@@ -7,4 +7,5 @@ Everything you may want to change is marked `EDIT` in `index.html`:
 - **Launch time:** `LAUNCH` in the script.
 - **Signups:** `data-endpoint` on the form, the address of your Kit form.
 - **Store link:** `STORE` in the script. When the countdown ends, it replaces the form with a button.
-- **Drop logos:** the files in `assets/drops`. Each reveal shows the next one.
+- **Logo artwork:** the list of images under `LOGO ARTWORK`, in the order they play, from `assets/logos`. Each one comes in two sizes and shows only inside the VOID letters.
+- **Speed:** `EVERY` in the script is the time between changes, and `--fade` in the styles is the length of the transition.
